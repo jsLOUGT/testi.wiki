@@ -4,6 +4,10 @@ Lisäsin yhden tekstin
 
 Ekologisen xx muutosehdotus 
 
+Linkki taulukkoon, kommentit alle
+
+
+https://github.com/jsLOUGT/testi/issues/2#issuecomment-536478486
 
 		
 
